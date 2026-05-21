@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f1ec;
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: #2d2926;
+    padding: 1.5rem;
+}
+
+.container {
+    background: #fff;
+    border-radius: 20px;
+    padding: 2.8rem 2.4rem 2.4rem;
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.04),
+        0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #2d2926;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.2rem;
+}
+
+hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #e8e4df;
+    margin: 1.2rem 0 2rem;
+}
+
+.timer {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: clamp(3.2rem, 10vw, 4.2rem);
+    font-weight: 600;
+    color: #1a1714;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    margin-bottom: 2.2rem;
+}
+
+.button-wrapper {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.button-wrapper button {
+    flex: 1;
+    padding: 0.7rem 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 500;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.button-wrapper button:active {
+    transform: scale(0.97);
+}
+
+#start {
+    background: #2d2926;
+    color: #fff;
+}
+
+#start:hover {
+    background: #3d3632;
+    box-shadow: 0 2px 8px rgba(45, 41, 38, 0.18);
+}
+
+#stop {
+    background: #eae6e0;
+    color: #2d2926;
+}
+
+#stop:hover {
+    background: #ddd8d1;
+}
+
+#reset {
+    background: none;
+    color: #9b9490;
+    border: 1.5px solid #e0dbd5;
+}
+
+#reset:hover {
+    border-color: #c5bfb8;
+    color: #2d2926;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 2rem 1.6rem 1.8rem;
+        border-radius: 16px;
+    }
+
+    .button-wrapper {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
